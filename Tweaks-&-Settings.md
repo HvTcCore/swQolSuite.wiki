@@ -22,7 +22,7 @@ If enabled, disables the check for a connecting surface when merging two subgrid
 If enabled, the editor component picker will include components marked as hidden (mainly deprecated ones).<br/>
 Changing this setting requires reloading the save/world to apply.
 
-### Shift Copies Transform
+### Shift Copies Transform **[!!Currently broken & disabled!!]**
 If enabled, holding Shift while using Ctrl+Click to copy a component will also copy the component's rotation/mirroring.<br/>
 If Placement Transform Editing is enabled, it copies the full (XML) transform.
 
