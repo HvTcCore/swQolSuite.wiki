@@ -22,7 +22,12 @@ If enabled, disables the check for a connecting surface when merging two subgrid
 If enabled, the editor component picker will include components marked as hidden (mainly deprecated ones).<br/>
 Changing this setting requires reloading the save/world to apply.
 
-### Shift Copies Transform **[!!Currently broken & disabled!!]**
+### Unlock Microcontroller Size **[InTest, added in v0.2.3-u.5]**
+If disabled, allows to load/edit/save microcontrollers with any(?) size. But changeing size when disabled will reset mc size to stock 6x6.<br/>
+If enabled, allows to set min-max size for mc editor sliders (limited by now 1-64). The above is also allowed.<br/>
+Both variants do not expand the field for placing nodes (still limited original 8x8 filed, but already placed outside the field nodes are not resets).
+
+### Shift Copies Transform **[Partially fixed in v0.2.3-u.5]**
 If enabled, holding Shift while using Ctrl+Click to copy a component will also copy the component's rotation/mirroring.<br/>
 If Placement Transform Editing is enabled, it copies the full (XML) transform.
 
