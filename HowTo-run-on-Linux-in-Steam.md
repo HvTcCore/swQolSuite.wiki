@@ -4,7 +4,7 @@
 1. Open Steam
 2. Right-click on Stormworks, select `Properties`
 3. In the `General` tab, you can see `Launch Options` field
-4. Paste in field command below (modified with your details, check [`Parameter Explanation`](#parameter-explanation)):
+4. Paste command below in field (modified with your details, check [`Parameter Explanation`](#parameter-explanation)):
 5. Launch game from Steam or use created shortcut from Steam
 6. When game starts - with it opens explorer.exe in folder you set in `[path_to_folder]`
 7. Run `swqols-inject.exe` in opened folder
