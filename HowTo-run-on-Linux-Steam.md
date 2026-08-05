@@ -15,7 +15,7 @@ PROTON_REMOTE_DEBUG_CMD="/home/[username]/.local/share/Steam/steamapps/compatdat
 #### Parameter Explanation
 * `[username]`: Your Linux username.
 * `[game_id]`: The unique Steam AppID of the game (for Stormworks - `573090`).
-* `explorer.exe`: File manager in Proton you can use to browse the virtual drives.
+* `explorer.exe`: File manager in Proton you can use to browse the virtual drives. _**Check that path to `explorer.exe` exists and correct!**_
 * `[path_to_folder]`: The specific directory you want the explorer to open automatically (e.g., SwQol).
 * `%command%`: Steam system command to run game correctly (necessary)
 
