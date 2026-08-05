@@ -25,7 +25,7 @@ Changing this setting requires reloading the save/world to apply.
 ### Unlock Microcontroller Size **[InTest, added in v0.2.3-u.5]**
 If disabled, allows to load/edit/save microcontrollers with any(?) size. But resizing when disabled will reset mc size to original 6x6.<br/>
 If enabled, allows to set min-max size for mc editor sliders (limited by now 1-64). The above is also allowed.<br/>
-Both variants do not expand the field for placing nodes (still limited original 8x8 filed, but already placed outside the field nodes are not resets).<br/>
+Both variants do not expand the field for placing nodes (still limited original 8x8 filed, but already placed outside the field nodes are not resets).
 #### ⚠️ BUG WARNING (Game limit, Unfixable):<br/>
 If you use "Unlock Microcontroller Size" - _`do not`_ paint microcontrollers with multiple colors if their dimensions multiply to _`900+`_ surfaces (e.g., 30x30, 50x18, 25x36, etc.);<br/>
 Use a `single solid color` to prevent `crashes`.
