@@ -16,11 +16,12 @@ PROTON_REMOTE_DEBUG_CMD="/home/[username]/.local/share/Steam/steamapps/compatdat
 * `[username]`: Your Linux username.
 * `[game_id]`: The unique Steam AppID of the game (for Stormworks - `573090`).
 * `explorer.exe`: File manager in Proton you can use to browse the virtual drives. _**Check that path to `explorer.exe` exists and correct!**_
+* * Possibly you can use only one path directly to `swqols-inject.exe` instead of `explorer.exe` without second path to folder (autoinject). But not tested
 * `[path_to_folder]`: The specific directory you want the explorer to open automatically (e.g., SwQol).
-* `%command%`: Steam system command to run game correctly (necessary)
+* `%command%`: Steam system command to run game correctly (_**always necessary**_)
 
 ---
-## Using Ultimate ASI loader (_Possibly, not tested_):
+## Using Ultimate ASI loader (_Autoinject. Possibly, not tested_):
 1. Download latest Ultimate ASI loader [zip file](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest/download/Ultimate-ASI-Loader_x64.zip) and extract `dinput8.dll` to Stormworks game folder
 2. Create `global.ini` (NOT global.ini.txt) file near extracted dll file with [`content`](#globalini-content) below
 3. Create `plugins` folder in Stormworks folder, copy `swqols.dll` (from SwQolSuite release archive) into it and rename to `swqols.asi`
