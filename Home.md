@@ -8,4 +8,4 @@ Original wiki (PieKing1215) **[here](https://github.com/PieKing1215/swQolSuite/w
 
 ### Visit [`Tweaks & Settings`](https://github.com/HvTcCore/swQolSuite/wiki/Tweaks-&-Settings) section to see options available in tool and their descriptions.
 
-### Visit [`HowTo run on Linux in Steam`](https://github.com/HvTcCore/swQolSuite/wiki/HowTo-run-on-Linux-in-Steam) section to see how to run SwQols on Linux in Steam)
+### Visit [`HowTo run on Linux in Steam`](https://github.com/HvTcCore/swQolSuite/wiki/HowTo-run-on-Linux-in-Steam) section to see how to run swQols on Linux in Steam)
