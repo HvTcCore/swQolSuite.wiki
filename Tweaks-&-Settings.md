@@ -21,11 +21,14 @@ If enabled, disables the check for a connecting surface when merging two subgrid
 ### Show Hidden Components
 If enabled, the editor component picker will include components marked as hidden (mainly deprecated ones).<br/>
 Changing this setting requires reloading the save/world to apply.
-Но изменение размеров если отключено - сбрасывает размер
+
 ### Unlock Microcontroller Size **[InTest, added in v0.2.3-u.5]**
 If disabled, allows to load/edit/save microcontrollers with any(?) size. But resizing when disabled will reset mc size to original 6x6.<br/>
 If enabled, allows to set min-max size for mc editor sliders (limited by now 1-64). The above is also allowed.<br/>
-Both variants do not expand the field for placing nodes (still limited original 8x8 filed, but already placed outside the field nodes are not resets).
+Both variants do not expand the field for placing nodes (still limited original 8x8 filed, but already placed outside the field nodes are not resets).<br/>
+#### ⚠️ BUG WARNING (Game limit, Unfixable):<br/>
+If you use "Unlock Microcontroller Size" - _`do not`_ paint microcontrollers with multiple colors if their dimensions multiply to _`900+`_ surfaces (e.g., 30x30, 50x18, 25x36, etc.);<br/>
+Use a `single solid color` to prevent `crashes`.
 
 ### Shift Copies Transform **[Partially fixed in v0.2.3-u.5]**
 If enabled, holding Shift while using Ctrl+Click to copy a component will also copy the component's rotation/mirroring.<br/>
@@ -34,6 +37,27 @@ If Placement Transform Editing is enabled, it copies the full (XML) transform.
 ### Placement Transform Editing
 If enabled, allows editing the transform (like in XML) of the component being placed, either in the UI or with Numpad 0-9 (& Alt).<br/>
 See [`Editor Placement Transform`](#editor-placement-transform) below.
+
+# Experimental (!Xenograft branch!)
+
+### SWRIPE - Illegal Property Editor
+Main switch for ported functions from [SWRIPE](https://github.com/MaxPain09/Stormworks-Realtime-Illegal-Property-Editor) tool.<br/>
+If enabled - shows options for it.
+
+### Capture Mode (F3)
+Enable this option and use the block settings editor in game to be able to edit properties for some blocks (automatic capture and display of compatible fields).<br/>
+To edit showed fields you need deselect block in game or use [`Prevent property writes`](#prevent-property-writes) option.
+
+### Prevent property writes
+If enabled, allows to edit block parameters without deselecting it in game and prevent reset already xml-ed parameters in other blocks you select.<br/>
+(It disables writing/clamping and sliders for blocks with supported options, so they will not work until the option is disabled).
+
+### Instant update
+If option disabled, you need to use "Apply" button to apply edited parameters.<br/>
+If option enabled, changed parameters are applied immediately.
+
+### Show captured addresses
+If enabled, shows captured addresses for selected block. This option needed mainly for debugging
 
 # Performance
 
