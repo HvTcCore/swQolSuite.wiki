@@ -83,7 +83,7 @@ I haven't had any issues using this but it's possible there's edge cases/side ef
 Disables the window automatically minimizing when it loses focus in fullscreen.<br/>
 Turning fullscreen off and back on while this is enabled also fixes the window being forced on top of all other windows.
 
-### Force Borderless Fullscreen
+### Force Borderless Fullscreen (May be not stable)
 Changes fullscreen to open as borderless instead of exclusive.<br/>
 You need to toggle fullscreen off and on for it to update.
 
